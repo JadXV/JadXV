@@ -20,6 +20,16 @@ Additional deep and high-level experience with several tools and operating syste
 
 ---
 
+## Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,vercel,docker,mongodb,redis,git,vscode,nodejs,linux,github,discordjs,unity,windows,apple,electron" />
+</p>
+
+And many more I couldn't find an icon for, including IDA Pro, and many many others.
+
+---
+
 ## GitHub Statistics
 
 <p>
