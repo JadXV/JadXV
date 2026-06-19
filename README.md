@@ -26,7 +26,7 @@ Additional deep and high-level experience with several tools and operating syste
 <img src="https://skillicons.dev/icons?i=aws,vercel,docker,mongodb,robloxstudio,git,vscode,nodejs,linux,github,discordjs,unity,windows,apple,electron" />
 </p>
 
-And many more I couldn't find an icon for, including IDA Pro, and many many others.
+And many many more I couldn't find an icon for, including things like IDA Pro.
 
 ---
 
@@ -38,4 +38,4 @@ And many more I couldn't find an icon for, including IDA Pro, and many many othe
 
 ---
 
-Note: Only around 20 of my ~300 projects are currently on GitHub. I plan to gradually upload and organize the rest over the coming months.
+Note: Only around 20 of my ~300 projects are currently on GitHub, due to this being my new account. I plan to gradually upload and organize the rest over the coming months.
